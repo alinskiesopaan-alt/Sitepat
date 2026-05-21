@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SITEPAT - Login</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <div class="login-card">
+            <div class="header">
+                <img src="download.jpeg" alt="Logo">
+                <div class="title-text">
+                    <h1>SITEPAT</h1>
+                    <p>Sistem Test Tepat Akurat</p>
+                </div>
+            </div>
+
+          <form id="loginForm">
+    <input type="text" id="nisn" placeholder="Masukkan NISN" required>
+    <input type="password" id="token" placeholder="Masukkan Token Ujian" required>
+    
+    <div class="captcha-container">
+        <div class="captcha-box">🧮 7 - 2 =</div>
+        <input type="number" id="captchaAnswer" placeholder="?" required>
+    </div>
+
+    <button type="button" onclick="handleLogin()">Masuk Ujian</button>
+</form>
+
+<script src="script.js"></script>
+
+            <div class="footer">
+                Created by Tim IT SMK Sangkuriang 1 Cimahi
+            </div>
+        </div>
+    </div>
+</body>
+</html>
